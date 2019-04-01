@@ -1,6 +1,6 @@
-###  https://api.lbtc.io/v2/totallbtc
+###  https://api.lbtc.io/getblockcount
 #### API description：
-#### 返回最新块高和lbtc流通量
+#### 获取最新块高和块哈希
 #### Request:
 `{`
   `"param": ""
@@ -8,8 +8,8 @@
 #### Response:
 <pre>
 {
-  "blockcount": 4114576,
-  "total": 3848087
+  "blockcount": 4828738,
+  "blockhash": "917d7bfc674820ea205118680e22ae3766278b59e8a1406848e4bdaf5e9ddfb8"
 }
 </pre>
 
@@ -469,5 +469,79 @@
   "error": null,
   "id": 1,
   "addr": "17e8rTdBcTVQmvoWbWDqtyxYQtM7zeZUaE"
+}
+</pre>
+
+
+
+
+###  https://api.lbtc.io/getaddressbalance?param=1MjdLcqxwMkbzXcn3nLkKwrygaX7ALYZBv
+#### API description：
+#### 获取地址余额
+#### Request:
+`{`
+  `"param": "1MjdLcqxwMkbzXcn3nLkKwrygaX7ALYZBv"
+`}
+#### Response:
+<pre>
+{
+  "result": 788248292648,
+  "error": null,
+  "id": 1,
+  "addr": "1MjdLcqxwMkbzXcn3nLkKwrygaX7ALYZBv"
+}
+</pre>
+
+
+
+###  https://api.lbtc.io/v2/totallbtc
+#### API description：
+#### 返回最新块高和lbtc流通量
+#### Request:
+`{`
+  `"param": ""
+`}
+#### Response:
+<pre>
+{
+  "blockcount": 4114576,
+  "total": 3848087
+}
+</pre>
+
+
+
+
+###  https://api.lbtc.io/v2/gettxbyaddr?param=1r2MPfcwUT5do8sSAZAe1UJeSspQBpyhf
+#### API description：
+#### 获取参数地址最新100条交易
+#### Request:
+`{`
+  `"param": "1r2MPfcwUT5do8sSAZAe1UJeSspQBpyhf"
+`}
+#### Response:
+<pre>
+{
+  "error": 0,
+  "msg": [
+    {
+      "txid": "326e2a5d9c22f0b5fa5cc6abd9aa09bc0e48cd760c050194160ddfb9b6d9f7f2",
+      "height": 4828637,
+      "time": 1554101530
+    },
+    {
+      "txid": "69c9840e312b868665afc2a9ccf5e0523dfffbb4b9886e3864700185a6ca84f8",
+      "height": 4828572,
+      "time": 1554101335
+    },
+    {
+      "txid": "edf5af2ca928630d290d55263e5374daece9335bfb65d402826cd9cfcce7d4d8",
+      "height": 4828516,
+      "time": 1554101167
+    },
+    {
+        ......
+    },
+  ]
 }
 </pre>
