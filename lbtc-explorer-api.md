@@ -656,3 +656,202 @@
 "url": 理事会成员的url链接,
 "votes": 理事会成员的投票数
 </pre>
+
+
+
+
+
+###  https://api.lbtc.io/v2/getlistvotedcommittee?param=1CKbTd4ThjmRFhaGbGVfqa5B1ivLuxYHQD
+#### API description：
+#### 返回理事会成员给谁投了票
+#### Request:
+`{`
+  `"param": "1CKbTd4ThjmRFhaGbGVfqa5B1ivLuxYHQD"
+`}
+#### Response:
+<pre>
+{
+  "error": 0,
+  "msg": [
+    {
+      "address": "1CKbTd4ThjmRFhaGbGVfqa5B1ivLuxYHQD",
+      "name": "TestCommitteesName"
+    }
+  ]
+}
+</pre>
+
+
+
+
+
+###  https://api.lbtc.io/v2/getlistvotedcommittee?param=1CKbTd4ThjmRFhaGbGVfqa5B1ivLuxYHQD
+#### API description：
+#### 返回理事会成员投票的地址和名字
+#### Request:
+`{`
+  `"param": "1CKbTd4ThjmRFhaGbGVfqa5B1ivLuxYHQD"
+`}
+#### Response:
+<pre>
+{
+  "error": 0,
+  "msg": [
+    {
+      "address": "1CKbTd4ThjmRFhaGbGVfqa5B1ivLuxYHQD",
+      "name": "TestCommitteesName"
+    }
+  ]
+}
+</pre>
+
+
+
+
+
+
+
+###  https://api.lbtc.io/v2/getlistcommitteevotes?param=TestCommitteesName
+#### API description：
+#### 返回给理事会成员投票的地址
+#### Request:
+`{`
+  `"param": "TestCommitteesName"
+`}
+#### Response:
+<pre>
+{
+  "error": 0,
+  "msg": [
+    {
+      "address": "18v1ox2JtFJ6Ds4oZWGCB8La5mZsVHiqzH"
+    },
+    {
+      "address": "1CKbTd4ThjmRFhaGbGVfqa5B1ivLuxYHQD"
+    }
+  ]
+}
+</pre>
+
+
+
+
+
+
+###  https://api.lbtc.io/v2/getbillsinfo
+#### API description：
+#### 返回所有议案详情
+#### Request:
+`{`
+  `"param": ""
+`}
+#### Response:
+<pre>
+{
+  "error": 0,
+  "msg": [
+    {
+      "title": "Change the DPOS reward mechanism of LBTC * 改变LBTC的DPOS奖励机制以防止LBTC的长期集中化",
+      "detail": "[Motion] Change the DPOS reward mechanism of LBTC to prevent long term centralisation of LBTC by private forging pools * [动议]建议改变LBTC的DPOS奖励机制，以防止私人锻造",
+      "url": "https://goo.gl/pYeB6C",
+      "starttime": 1544802385,
+      "endtime": 1545666368,
+      "committee": "12M23RqcFY9yuoac9piMrbmzBdh271pb62",
+      "options": [
+        {
+          "option": "Yes * 是",
+          "address": [
+            {
+              "voters": "1HgZBKUVhfYGpqKm2vx3APtUWUqN3tVkM",
+              "votes": 7428289800
+            },
+            {
+              "voters": "1ZeCu5qeumLRhV4QDsE1f2QtWAhPMyuZf",
+              "votes": 100095480
+            },
+            {
+              "voters": "1dDZv6cA5LkrBvax6ebEcxzsBHPiUeRaN",
+              "votes": 16824488315
+            },
+            {
+              "voters": "12M23RqcFY9yuoac9piMrbmzBdh271pb62",
+              "votes": 295998000
+            },
+            {
+              "voters": "1LXGYYcUGtBLmkmzRwcT69JoqBMzvSAC2W",
+              "votes": 814048318751
+            }
+          ]
+        },
+        {
+          "option": "No * 没有",
+          "address": [
+            
+          ]
+        }
+      ],
+      "state": {
+        "isfinished": true,
+        "ispassed": false,
+        "optoinindex": 0,
+        "totalvote": 838697190346
+      },
+      "id": "bf674efe7d1b82129c2d634e9c37214dfea00171"
+    },
+    {
+      ......
+    }
+  ]
+}
+</pre>
+
+
+
+
+
+###  https://api.lbtc.io/v2/voterbillsbyaddr?param=1CKbTd4ThjmRFhaGbGVfqa5B1ivLuxYHQD
+#### API description：
+#### 返回地址投票给的议案id
+#### Request:
+`{`
+  `"param": "1CKbTd4ThjmRFhaGbGVfqa5B1ivLuxYHQD"
+`}
+#### Response:
+<pre>
+{
+  "error": 0,
+  "msg": [
+    {
+      "id": "41c21759e215575a695f3827ab075542a8f8e5a3",
+      "index": 1
+    },
+    {
+      "id": "31c8ba875fc9824b94fb65dbf07574d0c62a5cfc",
+      "index": 0
+    }
+  ]
+}
+</pre>
+
+
+
+
+
+###  https://api.lbtc.io/v2/getlistcommitteebills?param=TestCommitteesName
+#### API description：
+#### 返回理事会成员提交的议案id
+#### Request:
+`{`
+  `"param": "TestCommitteesName"
+`}
+#### Response:
+<pre>
+{
+  "error": 0,
+  "msg": [
+    {
+      "billid": "41c21759e215575a695f3827ab075542a8f8e5a3"
+    }
+  ]
+}
+</pre>
