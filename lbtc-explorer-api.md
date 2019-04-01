@@ -291,54 +291,183 @@
     "count": 0
   },
   {
-    "name": "she",
-    "address": "1BToaKifAGPQ7uegTm4msyMcwbYrPFtFMp",
-    "count": 0
-  },
-  {
-    "name": "stone",
-    "address": "13UqjMg1AnnyeQ1FHsESXzekf7zWHuX4f4",
-    "count": 0
-  },
-  {
-    "name": "submarine",
-    "address": "13Hxe4GBFtVKwgoG6c7TCYRYnphwq11YSw",
-    "count": 0
-  },
-  {
-    "name": "todamoon",
-    "address": "1DgcQkq5X62Ty1nuST3hNuBWVd4uxUCqBC",
-    "count": 0
-  },
-  {
-    "name": "tokenminer_vote",
-    "address": "1MYQrqJ59HZDa7Bm9LYmWS84FzFUmiH4wL",
-    "count": 0
-  },
-  {
-    "name": "tree",
-    "address": "13ZnfxmhuEd8yZqc6cXTU2SKBGquVgT64J",
-    "count": 0
-  },
-  {
-    "name": "vai",
-    "address": "1PTcY8KzMTNDcSoxtfsi8ZmV8jvnmyPEV",
-    "count": 0
-  },
-  {
-    "name": "veriform",
-    "address": "1BM1AgVgJteCUkaRiiNPqYRVqSbyRaK4Yq",
-    "count": 0
-  },
-  {
-    "name": "yukiko",
-    "address": "12HZ6vXPycvh4jZaP93J25GCgUdH1qi1oz",
-    "count": 0
-  },
-  {
-    "name": "沫",
-    "address": "1G7jukK54h4k6KGhPJfHLFhJchdxXw22Zx",
-    "count": 0
+    ......
   }
 ]
+</pre>
+
+
+
+
+
+
+###  https://api.lbtc.io/search3?param=?
+#### API description：
+#### 查询接口
+#### Request:
+`{`
+  `"param": 12345 //块高
+`}
+#### Response:
+<pre>
+[
+  {
+    "result": {
+      "hash": "d5efb63c75ac55ec267d1a8405eee318dc7176e0ff348adfc11a43b7dbec437f",
+      "confirmations": 1626418,
+      "strippedsize": 286,
+      "size": 286,
+      "weight": 1144,
+      "height": 12345,
+      "version": 536870912,
+      "versionHex": "20000000",
+      "merkleroot": "6c37d5a279beb87ccc70b83bb30837b36bd46f25ef6b51e20e1176ca5754c1b0",
+      "tx": [
+        "6c37d5a279beb87ccc70b83bb30837b36bd46f25ef6b51e20e1176ca5754c1b0"
+      ],
+      "time": 1539250279,
+      "mediantime": 1539250261,
+      "nonce": 0,
+      "bits": "1b3fffc0",
+      "difficulty": 1,
+      "chainwork": "000000000000000000000000000000000000000000000000000000000000303a",
+      "previousblockhash": "aa8896fe24965975ce76ede6ea1e54257040f5cf67bdd4d73f165de7afe70055",
+      "nextblockhash": "b2b5d64fd5abb4bdb78594892a3e1e90c4da267f77c406478427d2fb6c57a5c1"
+    },
+    "error": null,
+    "id": 1
+  },
+  [
+    {
+      "result": {
+        "txid": "6c37d5a279beb87ccc70b83bb30837b36bd46f25ef6b51e20e1176ca5754c1b0",
+        "hash": "6c37d5a279beb87ccc70b83bb30837b36bd46f25ef6b51e20e1176ca5754c1b0",
+        "size": 205,
+        "vsize": 205,
+        "version": 65282,
+        "locktime": 0,
+        "vin": [
+          {
+            "coinbase": "0239300101",
+            "sequence": 4294967295
+          }
+        ],
+        "vout": [
+          {
+            "value": 0.0625,
+            "n": 0,
+            "scriptPubKey": {
+              "asm": "OP_DUP OP_HASH160 a02a9b99125c5ba622c5c632d3f1109d565f73ec OP_EQUALVERIFY OP_CHECKSIG",
+              "hex": "76a914a02a9b99125c5ba622c5c632d3f1109d565f73ec88ac",
+              "reqSigs": 1,
+              "type": "pubkeyhash",
+              "addresses": [
+                "1FbtA8qCwrvaRLHmyyZyyS21fwESq63Asq"
+              ]
+            }
+          },
+          {
+            "value": 0,
+            "n": 1,
+            "scriptPubKey": {
+              "asm": "OP_RETURN 0295c6d3e539bdeea5384af5a05294261f2848c17e4b17316f33bb15f5bb2b8159 304402203d99e08a52dfb8357d18b6d6bef33e9e26fe1d7a4162c83be25bee5d327182ed02202f03235f8201210ba01832e953109716a09d237f81808dedc1aea471ff553d99",
+              "hex": "6a210295c6d3e539bdeea5384af5a05294261f2848c17e4b17316f33bb15f5bb2b815946304402203d99e08a52dfb8357d18b6d6bef33e9e26fe1d7a4162c83be25bee5d327182ed02202f03235f8201210ba01832e953109716a09d237f81808dedc1aea471ff553d99",
+              "type": "nulldata"
+            }
+          }
+        ],
+        "blockhash": "d5efb63c75ac55ec267d1a8405eee318dc7176e0ff348adfc11a43b7dbec437f",
+        "height": 12345,
+        "confirmations": 1626418,
+        "time": 1539250279,
+        "blocktime": 1539250279
+      },
+      "error": null,
+      "id": 1
+    }
+  ]
+]
+</pre>
+
+#### Request:
+`{`
+  `"param": "185CrfwWxVyTCcjaRBmXuxyztq1G4xoH3r //地址
+`}
+#### Response:
+<pre>
+{
+  "result": 787193968876,
+  "error": null,
+  "id": 1,
+  "addr": "185CrfwWxVyTCcjaRBmXuxyztq1G4xoH3r"
+}
+</pre>
+
+#### Request:
+`{`
+  `"param": "daf1e5440cb0c09eced1211859ae4c842b70ba5c5349dbd6fc84a1c9971f93c3 //交易哈希
+`}
+#### Response:
+<pre>
+{
+  "result": {
+    "txid": "daf1e5440cb0c09eced1211859ae4c842b70ba5c5349dbd6fc84a1c9971f93c3",
+    "hash": "daf1e5440cb0c09eced1211859ae4c842b70ba5c5349dbd6fc84a1c9971f93c3",
+    "size": 207,
+    "vsize": 207,
+    "version": 65282,
+    "locktime": 0,
+    "vin": [
+      {
+        "coinbase": "030daa490101",
+        "sequence": 4294967295
+      }
+    ],
+    "vout": [
+      {
+        "value": 0.0625,
+        "n": 0,
+        "scriptPubKey": {
+          "asm": "OP_DUP OP_HASH160 4d94710a1b4e251a04118fd962410434ead856a8 OP_EQUALVERIFY OP_CHECKSIG",
+          "hex": "76a9144d94710a1b4e251a04118fd962410434ead856a888ac",
+          "reqSigs": 1,
+          "type": "pubkeyhash",
+          "addresses": [
+            "185CrfwWxVyTCcjaRBmXuxyztq1G4xoH3r"
+          ]
+        }
+      },
+      {
+        "value": 0,
+        "n": 1,
+        "scriptPubKey": {
+          "asm": "OP_RETURN 028bf744a6314c3d9a89edb27b4aa7b97e56d2b389f3c3c079d875213640d6eb72 30450221009f8df2c7fb90405b52f18f12dca39e9f5e3c4698ae0af5e0840b11f0cc1309a3022059df7d000114909299a7309a0f3d983f248d5bd73fcb0c5cb7e63d83a68513e1",
+          "hex": "6a21028bf744a6314c3d9a89edb27b4aa7b97e56d2b389f3c3c079d875213640d6eb724730450221009f8df2c7fb90405b52f18f12dca39e9f5e3c4698ae0af5e0840b11f0cc1309a3022059df7d000114909299a7309a0f3d983f248d5bd73fcb0c5cb7e63d83a68513e1",
+          "type": "nulldata"
+        }
+      }
+    ],
+    "blockhash": "75fedbb5e7fa08e0a1e6342078451411fcfcdc222ab4b5441d87a6a4646a1091",
+    "height": 4827661,
+    "confirmations": 87,
+    "time": 1554098599,
+    "blocktime": 1554098599
+  },
+  "error": null,
+  "id": 1
+}
+</pre>
+
+#### Request:
+`{`
+  `"param": "Jo //锻造节点名称
+`}
+#### Response:
+<pre>
+{
+  "result": 698371362640,
+  "error": null,
+  "id": 1,
+  "addr": "17e8rTdBcTVQmvoWbWDqtyxYQtM7zeZUaE"
+}
 </pre>
