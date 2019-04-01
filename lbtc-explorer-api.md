@@ -265,7 +265,7 @@
 #### 返回所有锻造节点的地址、名字和得票数
 #### Request:
 `{`
-  `"param": "Whale"
+  `"param": ""
 `}
 #### Response:
 <pre>
