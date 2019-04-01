@@ -1,5 +1,6 @@
 ###  https://api.lbtc.io/v2/totallbtc
-#### Returns the latest block height and the number of tokens generated
+#### API description：
+#### 返回最新块高和lbtc流通量
 #### Request:
 `{`
   `"param": ""
@@ -14,11 +15,13 @@
 
 
 
+
 ###  https://api.lbtc.io/getblockinfo?param=4114490
-#### Get block information by block height
+#### API description：
+#### 通过块高获取快信息
 #### Request:
 `{`
-  `"param": "4114490" //height
+  `"param": "4114490" //块高
 `}
 #### Response:
 <pre>
@@ -105,7 +108,8 @@
 
 
 ###  https://api.lbtc.io/gettxinfo?param=bebc1df95db7fe595fb5f2fdfe882b87be531e8586118dbf70d9c974f97a022d
-#### Get transaction information by trading hash
+#### API description：
+#### 获取交易信息
 #### Request:
 `{`
   `"param": "bebc1df95db7fe595fb5f2fdfe882b87be531e8586118dbf70d9c974f97a022d" //txhash
@@ -159,4 +163,182 @@
   "error": null,
   "id": 1
 }
+</pre>
+
+
+
+
+###  https://api.lbtc.io/getvotersbywitness?param=1BFJKtxojtuh8mhAWyc8t7HY7KkRM87JMa
+#### API description：
+#### 给参数地址投票的地址列表
+#### Request:
+`{`
+  `"param": "1BFJKtxojtuh8mhAWyc8t7HY7KkRM87JMa"
+`}
+#### Response:
+<pre>
+{
+  {
+    "result": [
+      "11kowCmzJXKTn8VcUSuWYhWvxdLh5cMf8",
+      "1U6TNpsTBb8obj5MYeagfeshJ7RmkZK72",
+      "1WtsYWVzRzcrMmZiXCqPw1kkp2UM1ZXdU",
+      "1fHcxBzXUg7K2AgT2nkZ3HbXsFMuWsY6A",
+      "1i6q3JfLtXnh5cbUt74iRqPQJCWnC9fFR",
+      "1iEChHMkzH5Bh91fioteXQRxmmEPKDZrC",
+      "1jxP488gE3VTxLerr2wXYNVMUMqbmGr6S",
+      "......"
+    ],
+    "error": null,
+    "id": 1
+  }
+}
+</pre>
+
+
+
+
+
+###  https://api.lbtc.io/getvotebyaddress?param=1BFJKtxojtuh8mhAWyc8t7HY7KkRM87JMa
+#### API description：
+#### 参数地址投票给锻造节点的地址和名字
+#### Request:
+`{`
+  `"param": "1BFJKtxojtuh8mhAWyc8t7HY7KkRM87JMa"
+`}
+#### Response:
+<pre>
+{
+  "result": [
+    {
+      "name": "Whale",
+      "delegate": "1WtsYWVzRzcrMmZiXCqPw1kkp2UM1ZXdU"
+    },
+    {
+      "name": "Trading",
+      "delegate": "1r2MPfcwUT5do8sSAZAe1UJeSspQBpyhf"
+    },
+    {
+      "name": "ryryan",
+      "delegate": "12aL5w9qTpbseeoZ3hbEPGA7mejbPxJmjr"
+    },
+    {
+      "name": "Yolo",
+      "delegate": "12zR7fw2H1RKStKoycLJ5pE6gUrTT55QTF"
+    },
+    {
+        ......
+    },
+  ],
+  "error": null,
+  "id": 1
+}
+</pre>
+
+
+
+
+
+
+###  https://api.lbtc.io/getwitnessshare?param=Whale
+#### API description：
+#### 获取锻造节点的的票数
+#### Request:
+`{`
+  `"param": "Whale"
+`}
+#### Response:
+<pre>
+{
+  "result": 66532726794498,
+  "error": null,
+  "id": 1
+}
+</pre>
+
+
+
+
+
+###  https://api.lbtc.io/getlistdelegates
+#### API description：
+#### 获取所有锻造节点的地址、名字和得票数
+#### Request:
+`{`
+  `"param": "Whale"
+`}
+#### Response:
+<pre>
+[
+  {
+    "name": "nikkio",
+    "address": "1EV5pK7ZN9BcnCNAgGvPXRLSAWj3WxVFv8",
+    "count": 0
+  },
+  {
+    "name": "nodemaster10",
+    "address": "1FcRLtVcBkmnJXHHP3S3Fbsv3UJ4KXVgDr",
+    "count": 0
+  },
+  {
+    "name": "saokong",
+    "address": "1JDqh9gbW8YPhY25PNjxaiZAd4vC5yy66m",
+    "count": 0
+  },
+  {
+    "name": "sea",
+    "address": "1EUzSxcjpE2iFxwgnm914ZwgxqoCFs9MrD",
+    "count": 0
+  },
+  {
+    "name": "she",
+    "address": "1BToaKifAGPQ7uegTm4msyMcwbYrPFtFMp",
+    "count": 0
+  },
+  {
+    "name": "stone",
+    "address": "13UqjMg1AnnyeQ1FHsESXzekf7zWHuX4f4",
+    "count": 0
+  },
+  {
+    "name": "submarine",
+    "address": "13Hxe4GBFtVKwgoG6c7TCYRYnphwq11YSw",
+    "count": 0
+  },
+  {
+    "name": "todamoon",
+    "address": "1DgcQkq5X62Ty1nuST3hNuBWVd4uxUCqBC",
+    "count": 0
+  },
+  {
+    "name": "tokenminer_vote",
+    "address": "1MYQrqJ59HZDa7Bm9LYmWS84FzFUmiH4wL",
+    "count": 0
+  },
+  {
+    "name": "tree",
+    "address": "13ZnfxmhuEd8yZqc6cXTU2SKBGquVgT64J",
+    "count": 0
+  },
+  {
+    "name": "vai",
+    "address": "1PTcY8KzMTNDcSoxtfsi8ZmV8jvnmyPEV",
+    "count": 0
+  },
+  {
+    "name": "veriform",
+    "address": "1BM1AgVgJteCUkaRiiNPqYRVqSbyRaK4Yq",
+    "count": 0
+  },
+  {
+    "name": "yukiko",
+    "address": "12HZ6vXPycvh4jZaP93J25GCgUdH1qi1oz",
+    "count": 0
+  },
+  {
+    "name": "沫",
+    "address": "1G7jukK54h4k6KGhPJfHLFhJchdxXw22Zx",
+    "count": 0
+  }
+]
 </pre>
