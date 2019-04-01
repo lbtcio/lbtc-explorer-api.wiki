@@ -1,6 +1,6 @@
 ###  https://api.lbtc.io/getblockcount
 #### API description：
-#### 获取最新块高和块哈希
+#### 返回最新块高和块哈希
 #### Request:
 `{`
   `"param": ""
@@ -18,7 +18,7 @@
 
 ###  https://api.lbtc.io/getblockinfo?param=4114490
 #### API description：
-#### 通过块高获取快信息
+#### 通过块高获取块信息
 #### Request:
 `{`
   `"param": "4114490" //块高
@@ -109,7 +109,7 @@
 
 ###  https://api.lbtc.io/gettxinfo?param=bebc1df95db7fe595fb5f2fdfe882b87be531e8586118dbf70d9c974f97a022d
 #### API description：
-#### 获取交易信息
+#### 返回交易信息
 #### Request:
 `{`
   `"param": "bebc1df95db7fe595fb5f2fdfe882b87be531e8586118dbf70d9c974f97a022d" //txhash
@@ -170,7 +170,7 @@
 
 ###  https://api.lbtc.io/getvotersbywitness?param=1BFJKtxojtuh8mhAWyc8t7HY7KkRM87JMa
 #### API description：
-#### 给参数地址投票的地址列表
+#### 返回给参数地址投票的地址列表
 #### Request:
 `{`
   `"param": "1BFJKtxojtuh8mhAWyc8t7HY7KkRM87JMa"
@@ -201,7 +201,7 @@
 
 ###  https://api.lbtc.io/getvotebyaddress?param=1BFJKtxojtuh8mhAWyc8t7HY7KkRM87JMa
 #### API description：
-#### 参数地址投票给锻造节点的地址和名字
+#### 返回参数地址投票给锻造节点的地址和名字
 #### Request:
 `{`
   `"param": "1BFJKtxojtuh8mhAWyc8t7HY7KkRM87JMa"
@@ -242,7 +242,7 @@
 
 ###  https://api.lbtc.io/getwitnessshare?param=Whale
 #### API description：
-#### 获取锻造节点的的票数
+#### 返回锻造节点的的票数
 #### Request:
 `{`
   `"param": "Whale"
@@ -262,7 +262,7 @@
 
 ###  https://api.lbtc.io/getlistdelegates
 #### API description：
-#### 获取所有锻造节点的地址、名字和得票数
+#### 返回所有锻造节点的地址、名字和得票数
 #### Request:
 `{`
   `"param": "Whale"
@@ -477,7 +477,7 @@
 
 ###  https://api.lbtc.io/getaddressbalance?param=1MjdLcqxwMkbzXcn3nLkKwrygaX7ALYZBv
 #### API description：
-#### 获取地址余额
+#### 返回地址余额
 #### Request:
 `{`
   `"param": "1MjdLcqxwMkbzXcn3nLkKwrygaX7ALYZBv"
@@ -514,7 +514,7 @@
 
 ###  https://api.lbtc.io/v2/gettxbyaddr?param=1r2MPfcwUT5do8sSAZAe1UJeSspQBpyhf
 #### API description：
-#### 获取参数地址最新100条交易
+#### 返回参数地址最新100条交易
 #### Request:
 `{`
   `"param": "1r2MPfcwUT5do8sSAZAe1UJeSspQBpyhf"
@@ -544,4 +544,115 @@
     },
   ]
 }
+</pre>
+
+
+
+
+###  https://api.lbtc.io/v2/newgetnode
+#### API description：
+#### 返回锻造节点状态
+#### Request:
+`{`
+  `"param": ""
+`}
+#### Response:
+<pre>
+{
+  "error": 0,
+  "msg": [
+    {
+      "address": "1LiKPvkHdiKLea1Zh5nvZRFira9SpY7KfR",
+      "status": "1",
+      "now": "0",
+      "ratio": 0.9379,
+      "name": "Abbey",
+      "count": 62833640740983
+    },
+    {
+      "address": "1CpgvGmm87Wqgu84G5voeFR5s9ADwGbQpc",
+      "status": "1",
+      "now": "0",
+      "ratio": 0.941,
+      "name": "XYZ",
+      "count": 62833640740983
+    },
+    {
+      "address": "1GrWYD4yQeiPbsRobvFych91ey43Vifya7",
+      "status": "1",
+      "now": "0",
+      "ratio": 0.9377,
+      "name": "JPMorgan",
+      "count": 62038633542198
+    },
+    {
+      "address": "165PBfCEys3KVw1se234Wy8mZ48g7xVwqw",
+      "status": "1",
+      "now": "0",
+      "ratio": 0.8736,
+      "name": "zthuning",
+      "count": 71657298702117
+    },
+    {
+      ......
+    }
+    
+  ]
+}
+</pre>
+#### Response Description:
+<pre>
+ "address": 节点地址,
+ "status": 节点本轮出块状态,
+ "now": 是否正在出块,
+ "ratio": 出块率,
+ "name": 节点名称,
+ "count": 总得票数
+</pre>
+
+
+
+
+
+
+
+###  https://api.lbtc.io/v2/getlistcommittees
+#### API description：
+#### 返回理事会成员信息列表
+#### Request:
+`{`
+  `"param": ""
+`}
+#### Response:
+<pre>
+{
+  "error": 0,
+  "msg": [
+    {
+      "address": "12M23RqcFY9yuoac9piMrbmzBdh271pb62",
+      "name": "Eagly",
+      "url": "LightningBTC.uk",
+      "votes": 58815701
+    },
+    {
+      "address": "19rSrWjji6GxLwWFHfjkar8SJeYwKwFQP3",
+      "name": "LightningBTC",
+      "url": "www.lbtc.group",
+      "votes": 0
+    },
+    {
+      "address": "1CKbTd4ThjmRFhaGbGVfqa5B1ivLuxYHQD",
+      "name": "TestCommitteesName",
+      "url": "TestCommitteesUrl",
+      "votes": 642363220
+    }
+  ]
+}
+</pre>
+#### Response Description:
+<pre>
+"address": 理事会成员的地址,
+"name": 理事会成员的名称,
+"url": 理事会成员的url链接,
+"votes": 理事会成员的投票数
 </pre>
