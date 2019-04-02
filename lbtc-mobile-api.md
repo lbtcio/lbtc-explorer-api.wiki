@@ -245,67 +245,6 @@
 
 
 
-###  https://127.0.0.1/mgetvotersbywitness?param=1BFJKtxojtuh8mhAWyc8t7HY7KkRM87JMa
-#### API description：
-#### 返回给参数地址投票的地址列表
-#### Request:
-`{`
-  `"param": "1BFJKtxojtuh8mhAWyc8t7HY7KkRM87JMa"
-`}
-#### Response:
-<pre>
-{
-  {
-    "result": [
-      "11kowCmzJXKTn8VcUSuWYhWvxdLh5cMf8",
-      "1U6TNpsTBb8obj5MYeagfeshJ7RmkZK72",
-      "1WtsYWVzRzcrMmZiXCqPw1kkp2UM1ZXdU",
-      "1fHcxBzXUg7K2AgT2nkZ3HbXsFMuWsY6A",
-      "1i6q3JfLtXnh5cbUt74iRqPQJCWnC9fFR",
-      "1iEChHMkzH5Bh91fioteXQRxmmEPKDZrC",
-      "1jxP488gE3VTxLerr2wXYNVMUMqbmGr6S",
-      "......"
-    ],
-    "error": null,
-    "id": 1
-  }
-}
-</pre>
-
-
-
-
-
-###  https://127.0.0.1/mgetvotersbywitness?param=1BFJKtxojtuh8mhAWyc8t7HY7KkRM87JMa
-#### API description：
-#### 返回给参数地址投票的地址列表
-#### Request:
-`{`
-  `"param": "1BFJKtxojtuh8mhAWyc8t7HY7KkRM87JMa"
-`}
-#### Response:
-<pre>
-{
-  {
-    "result": [
-      "11kowCmzJXKTn8VcUSuWYhWvxdLh5cMf8",
-      "1U6TNpsTBb8obj5MYeagfeshJ7RmkZK72",
-      "1WtsYWVzRzcrMmZiXCqPw1kkp2UM1ZXdU",
-      "1fHcxBzXUg7K2AgT2nkZ3HbXsFMuWsY6A",
-      "1i6q3JfLtXnh5cbUt74iRqPQJCWnC9fFR",
-      "1iEChHMkzH5Bh91fioteXQRxmmEPKDZrC",
-      "1jxP488gE3VTxLerr2wXYNVMUMqbmGr6S",
-      "......"
-    ],
-    "error": null,
-    "id": 1
-  }
-}
-</pre>
-
-
-
-
 
 
 ###  https://127.0.0.1/mlistunspent?start=107023&end=1070235&addr=mnMzxN2fk2xxDSvfWEDkvwTXwGAT4Yz9aA
