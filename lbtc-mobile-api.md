@@ -115,3 +115,220 @@
   "addr": "1MjdLcqxwMkbzXcn3nLkKwrygaX7ALYZBv"
 }
 </pre>
+
+
+
+
+###  https://127.0.0.1/mgettxbyaddr?param=1r2MPfcwUT5do8sSAZAe1UJeSspQBpyhf
+#### API description：
+#### 返回参数地址最新100条交易
+#### Request:
+`{`
+  `"param": "1r2MPfcwUT5do8sSAZAe1UJeSspQBpyhf"
+`}
+#### Response:
+<pre>
+{
+  "error": 0,
+  "msg": [
+    {
+      "txid": "326e2a5d9c22f0b5fa5cc6abd9aa09bc0e48cd760c050194160ddfb9b6d9f7f2",
+      "height": 4828637,
+      "time": 1554101530
+    },
+    {
+      "txid": "69c9840e312b868665afc2a9ccf5e0523dfffbb4b9886e3864700185a6ca84f8",
+      "height": 4828572,
+      "time": 1554101335
+    },
+    {
+      "txid": "edf5af2ca928630d290d55263e5374daece9335bfb65d402826cd9cfcce7d4d8",
+      "height": 4828516,
+      "time": 1554101167
+    },
+    {
+        ......
+    },
+  ]
+}
+</pre>
+
+
+
+
+###  https://127.0.0.1/mgetvotebyaddress?param=1BFJKtxojtuh8mhAWyc8t7HY7KkRM87JMa
+#### API description：
+#### 返回参数地址投票给锻造节点的地址和名字
+#### Request:
+`{`
+  `"param": "1BFJKtxojtuh8mhAWyc8t7HY7KkRM87JMa"
+`}
+#### Response:
+<pre>
+{
+  "result": [
+    {
+      "name": "Whale",
+      "delegate": "1WtsYWVzRzcrMmZiXCqPw1kkp2UM1ZXdU"
+    },
+    {
+      "name": "Trading",
+      "delegate": "1r2MPfcwUT5do8sSAZAe1UJeSspQBpyhf"
+    },
+    {
+      "name": "ryryan",
+      "delegate": "12aL5w9qTpbseeoZ3hbEPGA7mejbPxJmjr"
+    },
+    {
+      "name": "Yolo",
+      "delegate": "12zR7fw2H1RKStKoycLJ5pE6gUrTT55QTF"
+    },
+    {
+        ......
+    },
+  ],
+  "error": null,
+  "id": 1
+}
+</pre>
+
+
+
+
+
+
+###  https://127.0.0.1/mgetblockcount
+#### API description：
+#### 返回最新块高和块哈希
+#### Request:
+`{`
+  `"param": ""
+`}
+#### Response:
+<pre>
+{
+  "blockcount": 4828738,
+  "blockhash": "917d7bfc674820ea205118680e22ae3766278b59e8a1406848e4bdaf5e9ddfb8"
+}
+</pre>
+
+
+
+
+###  https://127.0.0.1/mgetvotersbywitness?param=1BFJKtxojtuh8mhAWyc8t7HY7KkRM87JMa
+#### API description：
+#### 返回给参数地址投票的地址列表
+#### Request:
+`{`
+  `"param": "1BFJKtxojtuh8mhAWyc8t7HY7KkRM87JMa"
+`}
+#### Response:
+<pre>
+{
+  {
+    "result": [
+      "11kowCmzJXKTn8VcUSuWYhWvxdLh5cMf8",
+      "1U6TNpsTBb8obj5MYeagfeshJ7RmkZK72",
+      "1WtsYWVzRzcrMmZiXCqPw1kkp2UM1ZXdU",
+      "1fHcxBzXUg7K2AgT2nkZ3HbXsFMuWsY6A",
+      "1i6q3JfLtXnh5cbUt74iRqPQJCWnC9fFR",
+      "1iEChHMkzH5Bh91fioteXQRxmmEPKDZrC",
+      "1jxP488gE3VTxLerr2wXYNVMUMqbmGr6S",
+      "......"
+    ],
+    "error": null,
+    "id": 1
+  }
+}
+</pre>
+
+
+
+
+###  https://127.0.0.1/mgetvotersbywitness?param=1BFJKtxojtuh8mhAWyc8t7HY7KkRM87JMa
+#### API description：
+#### 返回给参数地址投票的地址列表
+#### Request:
+`{`
+  `"param": "1BFJKtxojtuh8mhAWyc8t7HY7KkRM87JMa"
+`}
+#### Response:
+<pre>
+{
+  {
+    "result": [
+      "11kowCmzJXKTn8VcUSuWYhWvxdLh5cMf8",
+      "1U6TNpsTBb8obj5MYeagfeshJ7RmkZK72",
+      "1WtsYWVzRzcrMmZiXCqPw1kkp2UM1ZXdU",
+      "1fHcxBzXUg7K2AgT2nkZ3HbXsFMuWsY6A",
+      "1i6q3JfLtXnh5cbUt74iRqPQJCWnC9fFR",
+      "1iEChHMkzH5Bh91fioteXQRxmmEPKDZrC",
+      "1jxP488gE3VTxLerr2wXYNVMUMqbmGr6S",
+      "......"
+    ],
+    "error": null,
+    "id": 1
+  }
+}
+</pre>
+
+
+
+
+
+###  https://127.0.0.1/mgetvotersbywitness?param=1BFJKtxojtuh8mhAWyc8t7HY7KkRM87JMa
+#### API description：
+#### 返回给参数地址投票的地址列表
+#### Request:
+`{`
+  `"param": "1BFJKtxojtuh8mhAWyc8t7HY7KkRM87JMa"
+`}
+#### Response:
+<pre>
+{
+  {
+    "result": [
+      "11kowCmzJXKTn8VcUSuWYhWvxdLh5cMf8",
+      "1U6TNpsTBb8obj5MYeagfeshJ7RmkZK72",
+      "1WtsYWVzRzcrMmZiXCqPw1kkp2UM1ZXdU",
+      "1fHcxBzXUg7K2AgT2nkZ3HbXsFMuWsY6A",
+      "1i6q3JfLtXnh5cbUt74iRqPQJCWnC9fFR",
+      "1iEChHMkzH5Bh91fioteXQRxmmEPKDZrC",
+      "1jxP488gE3VTxLerr2wXYNVMUMqbmGr6S",
+      "......"
+    ],
+    "error": null,
+    "id": 1
+  }
+}
+</pre>
+
+
+
+
+
+
+###  https://127.0.0.1/mlistunspent
+#### API description：
+#### /********/
+#### Request:
+`{`
+  `"param": ""
+`}
+#### Response:
+<pre>
+
+</pre>
+
+
+###  https://127.0.0.1/msendrawtransaction
+#### API description：
+#### /********/
+#### Request:
+`{`
+  `"param": ""
+`}
+#### Response:
+<pre>
+
+</pre>
