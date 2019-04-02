@@ -308,27 +308,56 @@
 
 
 
-###  https://127.0.0.1/mlistunspent
+###  https://127.0.0.1/mlistunspent?start=107023&end=1070235&addr=mnMzxN2fk2xxDSvfWEDkvwTXwGAT4Yz9aA
 #### API description：
-#### /********/
+#### 返回指定块高内参数地址的未花费信息
 #### Request:
 `{`
-  `"param": ""
+  `"param": [
+      107023, //开始块高
+      1070235,//结束块高
+      ["mnMzxN2fk2xxDSvfWEDkvwTXwGAT4Yz9aA"] //查询地址
+  ]
 `}
 #### Response:
 <pre>
-
+[
+    {
+        "txid": "f77fee789de86076e858db149e45600fe1b74378eeb597d882678a2018047606",
+        "vout": 0,
+        "address": "mnMzxN2fk2xxDSvfWEDkvwTXwGAT4Yz9aA",
+        "account": "",
+        "scriptPubKey": "76a9144b175b92d29500418ab89f0b52d401cf6628e3bb88ac",
+        "amount": 0.06250000,
+        "confirmations": 176091,
+        "spendable": true,
+        "solvable": true
+      }, 
+      {
+        ......
+      }
+]
 </pre>
 
 
-###  https://127.0.0.1/msendrawtransaction
+###  https://127.0.0.1/msendrawtransaction?param=02ff000001069c770a0ae829...
 #### API description：
-#### /********/
+#### 返回已签名的交易哈希
 #### Request:
 `{`
-  `"param": ""
+  `"param": "02ff000001069c770a0ae829..."
 `}
+#### Request Description:
+<pre>
+ "param": 签名交易
+</pre>
 #### Response:
 <pre>
-
+    {
+      {
+        "result": "67f6e2ef6d18146c2e7f172b4cd651cca75fd72798754b3f229de658e4b0bc05",
+        "error": null,
+        "id": 1
+      }
+    }
 </pre>
