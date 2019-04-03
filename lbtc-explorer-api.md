@@ -663,30 +663,6 @@
 
 ###  https://api.lbtc.io/v2/getlistvotedcommittee?param=1CKbTd4ThjmRFhaGbGVfqa5B1ivLuxYHQD
 #### API description：
-#### 返回理事会成员给谁投了票
-#### Request:
-`{`
-  `"param": "1CKbTd4ThjmRFhaGbGVfqa5B1ivLuxYHQD"
-`}
-#### Response:
-<pre>
-{
-  "error": 0,
-  "msg": [
-    {
-      "address": "1CKbTd4ThjmRFhaGbGVfqa5B1ivLuxYHQD",
-      "name": "TestCommitteesName"
-    }
-  ]
-}
-</pre>
-
-
-
-
-
-###  https://api.lbtc.io/v2/getlistvotedcommittee?param=1CKbTd4ThjmRFhaGbGVfqa5B1ivLuxYHQD
-#### API description：
 #### 返回理事会成员投票的地址和名字
 #### Request:
 `{`
